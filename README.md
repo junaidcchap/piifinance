@@ -89,6 +89,10 @@ dataset_info:
 configs:
 - config_name: default
   data_files:
+  - split: combined_train
+    path: data/combined_train-*
+  - split: combined_test
+    path: data/combined_test-*
   - split: English_train
     path: data/English_train-*
   - split: English_test
@@ -117,8 +121,4 @@ configs:
     path: data/France_train-*
   - split: France_test
     path: data/France_test-*
-  - split: combined_train
-    path: data/combined_train-*
-  - split: combined_test
-    path: data/combined_test-*
 ---
