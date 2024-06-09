@@ -36,6 +36,12 @@ dataset_info:
   - name: __index_level_0__
     dtype: int64
   splits:
+  - name: combined_train
+    num_bytes: 106182787
+    num_examples: 50344
+  - name: combined_test
+    num_bytes: 11780669
+    num_examples: 5596
   - name: English_train
     num_bytes: 58245856
     num_examples: 26019
@@ -78,12 +84,6 @@ dataset_info:
   - name: France_test
     num_bytes: 897155
     num_examples: 443
-  - name: combined_train
-    num_bytes: 106182787
-    num_examples: 50344
-  - name: combined_test
-    num_bytes: 11780669
-    num_examples: 5596
   download_size: 99601540
   dataset_size: 235926912
 configs:
