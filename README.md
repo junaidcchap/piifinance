@@ -142,9 +142,9 @@ size_categories:
 - 10K<n<100K
 ---
 
+![image/webp](https://cdn-uploads.huggingface.co/production/uploads/632ca8dcdbea00ca213d101a/nxKiabD9puCKhJCDciMto.webp)
 
-
-# 💼 📊 Synthetic Financial Domain Docs with PII Labeled
+# 💼 📊 Synthetic Financial Domain Documents with PII Labels
 **gretelai/synthetic_pii_finance_multilingual** is a dataset of full length synthetic financial documents containing Personally Identifiable Information (PII), generated using [Gretel Navigator](https://gretel.ai/gretel-navigator) and released under Apache 2.0.
 
 This dataset is designed to assist with the following use cases:
