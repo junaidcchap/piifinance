@@ -84,7 +84,7 @@ This dataset is designed to assist with the following use cases:
 4. 🔒 Developing and testing data privacy solutions for the financial industry.
 
 ## Example Labeled Document
-![Example Labeled Document](https://cdn-uploads.huggingface.co/production/uploads/632ca8dcdbea00ca213d101a/JYVUEHfsm6H-d50LaSlp8.png)
+![image/png](https://cdn-uploads.huggingface.co/production/uploads/632ca8dcdbea00ca213d101a/EHx7Jt7mjchE4PvWqtm5m.png)
 
 ## Distribution of PII Types in Dataset
 ![image/png](https://cdn-uploads.huggingface.co/production/uploads/632ca8dcdbea00ca213d101a/Ve8EKZ0OWZjYmPBa0PoRQ.png)
