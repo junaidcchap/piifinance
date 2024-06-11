@@ -43,23 +43,17 @@ dataset_info:
     dtype: int64
   - name: groundedness_score
     dtype: int64
-  - name: pii_types
-    sequence: string
-  - name: pii_type_labels
-    sequence: int64
-  - name: pii_type_labels_flat
-    sequence: int64
   - name: __index_level_0__
     dtype: int64
   splits:
   - name: train
-    num_bytes: 115315124
+    num_bytes: 105992986
     num_examples: 50346
   - name: test
-    num_bytes: 12927734
+    num_bytes: 11876866
     num_examples: 5594
-  download_size: 54449268
-  dataset_size: 128242858
+  download_size: 53466899
+  dataset_size: 117869852
 configs:
 - config_name: default
   data_files:
