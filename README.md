@@ -1,4 +1,18 @@
 ---
+language:
+- en
+- fr
+- de
+- nl
+- es
+- it
+license: apache-2.0
+size_categories:
+- 10K<n<100K
+task_categories:
+- text-classification
+- fill-mask
+- token-classification
 dataset_info:
   features:
   - name: document_type
@@ -33,113 +47,31 @@ dataset_info:
     sequence: string
   - name: pii_type_labels
     sequence: int64
+  - name: pii_type_labels_flat
+    sequence: int64
   - name: __index_level_0__
     dtype: int64
   splits:
-  - name: combined_train
-    num_bytes: 106182787
-    num_examples: 50344
-  - name: combined_test
-    num_bytes: 11780669
-    num_examples: 5596
-  - name: English_train
-    num_bytes: 58245856
-    num_examples: 26019
-  - name: English_test
-    num_bytes: 6458358
-    num_examples: 2891
-  - name: Swedish_train
-    num_bytes: 7887830
-    num_examples: 4088
-  - name: Swedish_test
-    num_bytes: 852401
-    num_examples: 455
-  - name: Italian_train
-    num_bytes: 7899481
-    num_examples: 4025
-  - name: Italian_test
-    num_bytes: 889969
-    num_examples: 448
-  - name: Dutch_train
-    num_bytes: 7795562
-    num_examples: 4004
-  - name: Dutch_test
-    num_bytes: 872724
-    num_examples: 445
-  - name: Spanish_train
-    num_bytes: 8363110
-    num_examples: 4148
-  - name: Spanish_test
-    num_bytes: 925979
-    num_examples: 461
-  - name: German_train
-    num_bytes: 8001261
-    num_examples: 4077
-  - name: German_test
-    num_bytes: 884083
-    num_examples: 453
-  - name: France_train
-    num_bytes: 7989687
-    num_examples: 3983
-  - name: France_test
-    num_bytes: 897155
-    num_examples: 443
-  download_size: 99601540
-  dataset_size: 235926912
+  - name: train
+    num_bytes: 115315124
+    num_examples: 50346
+  - name: test
+    num_bytes: 12927734
+    num_examples: 5594
+  download_size: 54449268
+  dataset_size: 128242858
 configs:
 - config_name: default
   data_files:
-  - split: combined_train
-    path: data/combined_train-*
-  - split: combined_test
-    path: data/combined_test-*
-  - split: English_train
-    path: data/English_train-*
-  - split: English_test
-    path: data/English_test-*
-  - split: Swedish_train
-    path: data/Swedish_train-*
-  - split: Swedish_test
-    path: data/Swedish_test-*
-  - split: Italian_train
-    path: data/Italian_train-*
-  - split: Italian_test
-    path: data/Italian_test-*
-  - split: Dutch_train
-    path: data/Dutch_train-*
-  - split: Dutch_test
-    path: data/Dutch_test-*
-  - split: Spanish_train
-    path: data/Spanish_train-*
-  - split: Spanish_test
-    path: data/Spanish_test-*
-  - split: German_train
-    path: data/German_train-*
-  - split: German_test
-    path: data/German_test-*
-  - split: France_train
-    path: data/France_train-*
-  - split: France_test
-    path: data/France_test-*
+  - split: train
+    path: data/train-*
+  - split: test
+    path: data/test-*
 tags:
 - synthetic
 - PII
 - finance
 - full-documents
-license: apache-2.0
-task_categories:
-- text-classification
-- fill-mask
-- token-classification
-language:
-- en
-- fr
-- de
-- nl
-- es
-- it
-size_categories:
-- 10K<n<100K
 ---
 <center>
   <img src="https://cdn-uploads.huggingface.co/production/uploads/632ca8dcdbea00ca213d101a/nxKiabD9puCKhJCDciMto.webp" alt="gretelai/synthetic_pii_finance_multilingual v1" width="600px">
