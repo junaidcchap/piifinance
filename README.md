@@ -85,7 +85,7 @@ This dataset is designed to assist with the following use cases:
 ![Example Labeled Document](https://cdn-uploads.huggingface.co/production/uploads/632ca8dcdbea00ca213d101a/JYVUEHfsm6H-d50LaSlp8.png)
 
 ## Distribution of PII Types in Dataset
-![Distribution of PII Types](https://cdn-uploads.huggingface.co/production/uploads/632ca8dcdbea00ca213d101a/URSL8TWCxxwvdsGuoNgMU.png)
+![image/png](https://cdn-uploads.huggingface.co/production/uploads/632ca8dcdbea00ca213d101a/Ve8EKZ0OWZjYmPBa0PoRQ.png)
 
 # Dataset Contents
 - **55,940 records** partitioned into 50,776 train and 5,164 test records.
@@ -106,37 +106,37 @@ This dataset is designed to assist with the following use cases:
 ### Distinct PII Types:
 The types of personally identifiable information (PII) included in this dataset are popular types used in the financial industry. When possible, tag names are aligned with the Python `Faker` generator names, simplifying the use of this dataset to train models to replace detected PII with fake items.
 
-| PII Type                     | Train  | Test |
-|------------------------------|--------|------|
-| account_pin                  | 1,274  | 135  |
-| api_key                      | 923    | 90   |
-| bank_routing_number          | 1,449  | 161  |
-| bban                         | 1,474  | 169  |
-| company                      | 56,471 | 6,209 |
-| credit_card_number           | 1,194  | 150  |
-| credit_card_security_code    | 1,312  | 123  |
-| customer_id                  | 1,801  | 217  |
-| date                         | 14,099 | 1,618 |
-| date_of_birth                | 2,332  | 257  |
-| date_time                    | 795    | 61   |
-| driver_license_number        | 1,276  | 133  |
-| email                        | 5,100  | 583  |
-| employee_id                  | 1,660  | 211  |
-| first_name                   | 2,563  | 281  |
-| iban                         | 1,826  | 191  |
-| ipv4                         | 1,274  | 130  |
-| ipv6                         | 1,038  | 119  |
-| last_name                    | 1,654  | 155  |
-| local_latlng                 | 810    | 89   |
-| name                         | 64,549 | 6,935 |
-| passport_number              | 1,407  | 155  |
-| password                     | 804    | 86   |
-| phone_number                 | 8,338  | 885  |
-| ssn                          | 1,320  | 146  |
-| street_address               | 38,006 | 4,146 |
-| swift_bic_code               | 1,921  | 223  |
-| time                         | 4,654  | 468  |
-| user_name                    | 905    | 72   |
+| PII Type                  |   train |   test |
+|:--------------------------|--------:|-------:|
+| account_pin               |    1266 |    143 |
+| api_key                   |     922 |     91 |
+| bank_routing_number       |    1452 |    158 |
+| bban                      |    1477 |    166 |
+| company                   |   56338 |   6342 |
+| credit_card_number        |    1224 |    120 |
+| credit_card_security_code |    1275 |    160 |
+| customer_id               |    1823 |    195 |
+| date                      |   75830 |   8469 |
+| date_of_birth             |    2339 |    250 |
+| date_time                 |     767 |     89 |
+| driver_license_number     |    1269 |    140 |
+| email                     |   12914 |   1422 |
+| employee_id               |    1696 |    175 |
+| first_name                |    2565 |    279 |
+| iban                      |    1814 |    203 |
+| ipv4                      |    1591 |    164 |
+| ipv6                      |    1191 |    134 |
+| last_name                 |    1594 |    215 |
+| local_latlng              |     802 |     97 |
+| name                      |   89642 |  10318 |
+| passport_number           |    1426 |    136 |
+| password                  |     789 |    101 |
+| phone_number              |    8277 |    946 |
+| ssn                       |    1313 |    153 |
+| street_address            |   37845 |   4307 |
+| swift_bic_code            |    1917 |    227 |
+| time                      |   15735 |   1746 |
+| user_name                 |     906 |     71 |
 
 The use of synthetic data eliminates the risk of exposing real PII while providing a diverse and representative dataset for training and evaluation.
 
