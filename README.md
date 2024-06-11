@@ -15,6 +15,8 @@ task_categories:
 - token-classification
 dataset_info:
   features:
+  - name: level_0
+    dtype: int64
   - name: index
     dtype: int64
   - name: document_type
@@ -45,8 +47,6 @@ dataset_info:
     dtype: int64
   - name: groundedness_score
     dtype: int64
-  - name: __index_level_0__
-    dtype: int64
   splits:
   - name: train
     num_bytes: 106395754
@@ -54,7 +54,7 @@ dataset_info:
   - name: test
     num_bytes: 11921618
     num_examples: 5594
-  download_size: 53800756
+  download_size: 53799552
   dataset_size: 118317372
 configs:
 - config_name: default
