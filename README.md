@@ -45,15 +45,17 @@ dataset_info:
     dtype: int64
   - name: groundedness_score
     dtype: int64
+  - name: __index_level_0__
+    dtype: int64
   splits:
   - name: train
-    num_bytes: 105992986
+    num_bytes: 106395754
     num_examples: 50346
   - name: test
-    num_bytes: 11876866
+    num_bytes: 11921618
     num_examples: 5594
-  download_size: 53465399
-  dataset_size: 117869852
+  download_size: 53800756
+  dataset_size: 118317372
 configs:
 - config_name: default
   data_files:
