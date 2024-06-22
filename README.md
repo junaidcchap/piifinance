@@ -234,5 +234,127 @@ All data in this generated dataset is Apache 2.0 licensed and can be used for an
   month = {June},
   year = {2024},
   url = {https://huggingface.co/datasets/gretelai/synthetic_pii_finance_multilingual}
-}
+}Sujet 1
+
+L’HERITAGE EST-IL UN OBSTACLE A L’INNOVATION ?
+
+Pour répondre  à cette problématique, je vais d’abord énumérer les raisons pour lesquelles, L’héritage serait un moteur potentiel à l’innovation puis un deuxième axe où j’explique pourquoi L’héritage peut également être un obstacle à l’innovation et pour finir je donnerai une conclusion.
+
+
+L’héritage est un moteur potentiel à l’innovation 
+
+Car premièrement, 
+
+
+L’héritage peut permettre d’avoir accès à des ressources économiques assez importantes pour investir dans la recherche et le développement d’une idée qui deviendra une innovation 
+
+
+En effet, nous savons que, pour que  une innovation voit le jour, il y a parmi les étapes clés, tout un processus de recherche, qui demande des ressources financières conséquentes. 
+Le financement d’une future innovation trouve son origine, 
+-	premièrement, dans les recettes publiques, l’innovation qui va en découler est dite publique. 
+-	Puis il existe l’innovation privée qui est financée par des entreprises privées. 
+Plus une entreprise possède de moyens économiques, plus elle est amenée et se trouve dans des conditions de plus en plus favorables pour innover car elle a les moyens de créer un cadre favorable pour l’innovation. 
+Par exemple le fait d’acheter des outils de haute technologie pour aider à la conception d’un produit innovent ou employer du personnel pour plus de productivité.
+L’homme le plus riche du monde par exemple n’est pas parti de zéro. Il est français et il s’appelle Bernard Arnaud et il possède plusieurs entreprises innovantes dans le secteur de la mode. À la fin de ses études, Bernard Arnaud hérite de l’entreprise familiale qui est estimé à l’époque à 25 millions d’euros et grâce à son génie pour les affaires, il réussit à la fructifier et aujourd’hui il est l’homme le plus riche du monde avec une fortune estimé à près de 250 milliards d’euros
+
+Au-delà de l’aspect financier, il existe aussi une forme d’héritage inestimable, qui est la transmission de savoir-faire et de compétences de père en fils par exemple.
+
+Hériter de savoirs-faire et de compétences dans un domaine est  catalyseur de bonnes idées aboutissant à l’innovation (transmission de capital culturel)
+
+
+L’innovation c’est avant tout la concrétisation d’une bonne idée. 
+
+Naître dans une famille où par exemple un des parents possède des compétences dans un domaine spécifiques peut inspirer sa descendance pour trouver des idées ou encore valoriser et exploiter de manière intelligente, un talent chez eux. 
+C’est une situation de mise en pratique de ce qu’on appelle plus communément la transmission de capital culturel.
+
+Le capital culturel est une notion qui doit son existence au sociologue Pierre BOURDIEU, il désigne les diplômes, les connaissances, ainsi que la possession d’objets culturels.
+
+Il y a juste à regarder les hommes les plus riches du monde ou ceux qui possèdent les entreprises de haute technologie. Ils ont pratiquement tous de familles aisées.
+
+Le père de Bernard Arnaud était ingénieur et possédait une entreprise de BTP il a repéré très tôt le potentiel de son fils et l’a donc tout naturellement  poussé à faire des études à la hauteur de son intellect. Ce qu’il a mené à Polytechnique l’une des plus grandes écoles, si ce n’est la plus grande école du pays où il a pu alimenter ses capacités.
+Bill Gates, qui fait partie des hommes les plus riches du monde qui possède Microsoft un des groupes les plus innovateurs  de notre génération provient d’une famille bourgeoise qui l’a poussé dès son plus jeune âge, avoir un esprit de compétition et a toujours vouloir être le meilleur. Ils ont les moyens de lui acheter les livres qui le stimulent intellectuellement. ils l’inscrivent dans une des meilleures écoles privées de sa région.
+Une école de privilégiés qui a pour but d’initier les élèves à l’informatique il y découvre  les ordinateurs qui était des outils très rare et car très coûteux, il apprend à s’en servir très rapidement grâce à son génie et c’est naturellement qu’il va apprendre à coder,  c’est le début d’une suite de nombreuses innovations qui feront de lui le milliardaire révolutionnaire d’aujourd’hui.
+
+L’héritage d’un capital social permet de stimuler la concrétisation d’une idée innovatrice 
+
+
+Lorsqu’on parle de capital social, en sciences sociales c’est l’ensemble des relations personnelles qu’un individu peut utiliser pour servir son intérêt. 
+
+Et ce capital social peut être transmis naturellement au sein d’une famille. 
+
+Dans le cas d’une entreprise familiale par exemple , le parent entrepreneur va fonder une entreprise, il va établir des liens sociaux solide avec plusieurs entités que ce soit avec d’autres entrepreneurs, centre de recherche etc. auxquels il aurait fait profiter de ses services que ce soit gratuitement en échange d’un autre service, ou bien  avec un service personnalisé et inversement, ce qui va installer une certaine confiance entre les deux entités et donc renforcer le capital social de l’entreprise familiale.
+ Car, accorder un service permet d’installer chez l’autre un sentiment de redevance envers soi.
+
+Et lorsque le parent va léguer son entreprise à sa descendance, celle-ci va conserver ce capital et donc cela va faciliter les affaires de l’entreprise qui se trouvera dans de meilleures conditions pour innover .
+
+
+
+
+TRANSITION (CONCLUSION DE I, OUVERTURE SUR LE II) : 
+Lorsqu’on parle d’héritage, on a tendance à tout de suite penser à l’héritage d’un capital économique sans prendre en compte que ce capital économique est souvent accompagné par d’autres formes d’héritage, qui possèderaient des rôles aussi voir plus importants que l’argent dans la fructification du capital économique.
+Malheureusement, cela n’est pas toujours le cas ou c’est insuffisant, ce qui introduit l’objet de notre second axe.
+
+
+
+L’héritage peut-être un obstacle à l’innovation 
+
+L’absence de méritocratie : la concentration de ressources chez des agents qui n’ont pas nécessairement le potentiel de les exploiter à des fins innovatrices
+
+
+Hériter d’un patrimoine se fait grâce à la naissance et non au mérite privant des ressources à d’autres personnes qui aurait un meilleur potentiel pour innover. 
+
+Les ressources ont donc un risque de ne pas être utilisées  de la manière la plus intelligente.
+
+Ce qu’un agent possède un autre agent en est privé, et donc transmettre un héritage prive potentiellement à  des agents plus méritants ayant un potentiel plus important pour d’innover de le faire.
+
+Pour pouvoir investir dans une innovation, il faut également avoir un certain niveau d’intelligence financière, ce qui n’est pas à la porté de tous. 
+Le parent qui cède son patrimoine prend donc le risque que  le capital soit utilisé à des fins personnelles qui risquerait non pas de le fructifier mais de le diminuer avec une mauvaise gestion. 
+
+Prenons l’exemple du groupe Lagardère :
+
+Fondé par Jean-Luc Lagardère, le groupe est devenu un acteur majeur dans les domaines de la presse, de l’édition et de l’audiovisuel. Après la mort de Jean-Luc Lagardère en 2003, son fils Arnaud Lagardère a pris les rênes de l’entreprise. La gestion d’Arnaud Lagardère a été marquée par plusieurs controverses et des décisions stratégiques contestées.
+
+Sous sa direction, le groupe a subi des difficultés financières et une série de désinvestissements. 
+
+Un exemple marquant : 
+
+En 2011, Arnaud Lagardère a décidé de vendre la participation du groupe dans EADS (devenu Airbus Group), une décision qui a été critiquée par de nombreux actionnaires. De plus, le groupe a dû faire face à une dette croissante et à des performances en baisse dans certaines de ses branches.
+
+
+
+Le rôle des institutions et des politiques publiques 
+
+
+Investir dans l’innovation est un risque qui a également un coût que tout le monde n’est pas disposé à prendre (y compris les héritiers qui ne sont pas forcément des entrepreneurs) surtout quand les institutions  se libéralisent
+
+
+Dans un article de l’Alternative Economique (un média indépendant) titré Une société d’héritier paru en février  2011, nombreux constats sont effectué en rapport directe avec notre sujet je vais en exposer quelque uns qui m’ont marqués. 
+
+-	depuis les années 1980, le poids de l’héritage dans l’enrichissement personnel a considérablement augmenté, revenant à des niveaux comparable à ceux du XIXe siècle. Cela signifie que l’enrichissement repose de plus en plus sur la transmission de patrimoine plutôt que sur le mérite.
+
+-	Les politiques fiscales favorables à l’épargne ont rendu l’héritage plus avantageux par rapport au travail et à l’entreprenariat
+
+-	La fiscalité sur les successions et les donations est devenue de plus en plus légères.
+
+Un exemple récent : notre président actuel, Emmanuel Macron a supprimé l’ISF,  l’impôt de solidarité sur la fortune, 
+L'Impôt de Solidarité sur la Fortune (ISF) était un mécanisme fiscal français pesant sur les contribuables dont le patrimoine dépassait 1.3 million d'euros. 
+
+Donc on note ici que certains agents héritent d’un patrimoine important, n’ayant pas forcément des projets d’entreprendre et les institutions ne les pousse pas forcément à le faire. 
+En faisant un calcul coût/avantage, ils constatent que le mieux serait de favoriser l’option de conserver leurs richesses, transmis par leurs ascendants, plutôt que de prendre des risques à investir et donc risquer potentiellement  de tout perdre.
+
+
+Le conservatisme et la résistance au changement empêche les héritiers d’avancer avec leur temps donc d’innover 
+
+
+Hériter d’une entreprise familiale pousse parfois les héritiers à vouloir conserver des traditions qui ne sont pas forcément bénéfiques à l’entreprise et donc excluant toute possibilité d’innover, les empêchant de répondre à une demande qui évolue constamment.
+
+
+Un rapport de l’OCDE de 2017 indique que les entreprises familiales sont généralement moins innovantes que les entreprises non familiales. Elles investissent moins en recherche et développement (R&D) en proportion de leur chiffre d’affaires. 
+
+
+
+CONCLUSION :
+
+En conclusion, l’héritage peut être à la fois un catalyseur et un frein à l’innovation. Il offre des ressources financières, parfois accompagnées de savoir-faire et de réseaux sociaux précieux complémentaires à l’héritage économique qui facilite l’entreprenariat et donc l’innovation. En contre partie l’héritage peut aussi entraver l’innovation à cause de  l’absence de méritocratie qui peut entraîner une mauvaise gestion des ressources léguées , ou  un  conservatisme qui empêcherait les héritiers d’innover. 
+
 ```
